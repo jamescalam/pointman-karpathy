@@ -3,7 +3,7 @@
 [extension]
 id = "karpathy"
 name = "Karpathy rules"
-version = "0.5.0"
+version = "0.5.1"
 node = ">=0.6,<1"
 publisher = "jamescalam"
 summary = "Read and ask who knows, push back, stop on surprises, small diffs, only your part, checked steps, evidence, own your handoffs."
